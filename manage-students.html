@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Manage Students - SUZA SMS</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <style>
+        .sidebar { background: #212529; min-height: 100vh; color: white; position: fixed; width: 220px; }
+        .sidebar a { color: #adb5bd; padding: 12px 20px; display: block; text-decoration: none; border-bottom: 1px solid #343a40; }
+        .sidebar a:hover { background: #0d6efd; color: white; }
+        .main-content { margin-left: 220px; background: #f8f9fa; min-height: 100vh; }
+        .footer { font-size: 12px; text-align: center; padding: 15px; background: #fff; border-top: 1px solid #dee2e6; width: 100%; }
+    </style>
+</head>
+<body>
+    <div class="d-flex">
+        <div class="sidebar">
+            <div class="p-4 fw-bold text-center border-bottom">SUZA SMS</div>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="manage-users.html">Manage Users</a>
+            <a href="manage-students.html" class="bg-primary text-white">Manage Students</a>
+            <a href="manage-courses.html">Manage Courses</a>
+            <a href="manage-allocation.html">Course Allocation</a>
+            <a href="manage-results.html">Manage Results</a>
+            <a href="index.html" class="text-danger mt-5">Logout</a>
+        </div>
+        <div class="main-content w-100">
+            <nav class="navbar navbar-light bg-white shadow-sm px-4 py-3 mb-4">
+                <span class="navbar-brand fw-bold">Student Records</span>
+            </nav>
+            <div class="container-fluid px-4">
+                <div class="card shadow-sm">
+                    <div class="card-header bg-success text-white d-flex justify-content-between">
+                        <span>Active Students</span>
+                        <button class="btn btn-sm btn-light">+ Register Student</button>
+                    </div>
+                    <div class="card-body">
+                        <table class="table table-striped border">
+                            <thead>
+                                <tr>
+                                    <th>Reg No</th>
+                                    <th>Full Name</th>
+                                    <th>Course</th>
+                                    <th>Gender</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>BIT/12/2024</td>
+                                    <td>Khalfan Ali</td>
+                                    <td>BIT</td>
+                                    <td>Male</td>
+                                    <td><button class="btn btn-sm btn-warning">Profile</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <footer class="footer fixed-bottom">2025 The State University of Zanzibar | Version 1.0.2</footer>
+        </div>
+    </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
